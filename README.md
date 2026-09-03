@@ -7,4 +7,4 @@ Technology is the means. Life is always the point. I build to raise quality of l
 - Sharing the whole process on YouTube: [휴고조 Hugo Jo (@hugohsjo)](https://youtube.com/@hugohsjo)
 - Writing at [hugojo.com](https://hugojo.com)
 
-Reach me: hugohsjo@gmail.com · [Instagram](https://instagram.com/hugohsjo) · [Threads](https://threads.net/@hugohsjo) · [X](https://x.com/hugohsjo) · [LinkedIn](https://linkedin.com/in/hugohsjo)
+Reach me: hugohsjo@gmail.com · [Instagram](https://instagram.com/hugohsjo) · [Threads](https://threads.net/@hugohsjo) · [X](https://x.com/hugohsjo) · [TikTok](https://tiktok.com/@hugohsjo) · [LinkedIn](https://linkedin.com/in/hugohsjo)
